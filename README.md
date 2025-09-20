@@ -1,92 +1,78 @@
-# 👋 Hi, I'm Yash Ramteke
-
-Mumbai, Maharashtra, India  
-📧 yashramteke91@gmail.com • 📱 +91-8329550107  
-[LinkedIn](https://linkedin.com/in/yash-ramteke) • [GitHub](https://github.com/YashRamteke101)
+<!-- Banner -->
+<h1 align="center">Hi 👋, I'm Yash Ramteke</h1>
+<h3 align="center">Frontend Engineer | React.js | Next.js | TypeScript</h3>
 
 ---
 
-## 🚀 Profile Summary
-
-Experienced **Frontend Senior Software Engineer** with nearly 3 years of expertise building scalable, efficient web applications.  
-Skilled in modern front-end tech, agile workflows, and software testing. A strong team collaborator with a proven record of delivering impactful products and driving continuous learning.
-
----
-
-## 🛠️ Core Skills
-
-**Languages:**  
-JavaScript (ES6+), TypeScript, HTML, CSS, Node.js
-
-**Frontend Frameworks & Libraries:**  
-React.js, Next.js, React Native, Redux, React Query, React Hook Form, Material UI, Chakra UI, Shadcn UI, Tailwind CSS, Bootstrap, Storybook
-
-**API Integration:**  
-REST APIs, GraphQL, Axios
-
-**Testing & Quality:**  
-Jest, React Testing Library, Prettier, ESLint, Husky
-
-**DevOps & Tools:**  
-Docker, Git, GitHub, GitLab, Nx, Turborepo, Monorepo, Micro Frontend, npm, yarn, pnpm, Rollup
-
-**CI/CD:**  
-GitHub Actions, GitLab CI/CD
-
-**Development:**  
-Frontend Architecture, UI/UX Focus, Agile Methodologies, Project Management, Problem Solving, Requirement Gathering
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&center=true&vCenter=true&width=500&lines=Frontend+Engineer;React.js+%7C+Next.js+%7C+TypeScript;Building+Scalable+Banking+Applications;Clean+Code+%26+Reusable+Components;Always+Learning+%26+Exploring" />
+</p>
 
 ---
 
-## 💼 Professional Experience
-
-**Senior Software Engineer**  
-iDigiCloud Technologies Pvt. Ltd., Mumbai  
-_August 2022 – Present_
-
-- Developed highly responsive UI components with React & TypeScript, improving complex financial platform UX by **30%**
-- Enhanced frontend performance (lazy loading, code splitting, memoization) for **30% faster page loads**
-- Optimized state management (React Context API, Redux, React Query) for **20% better performance**
-- Collaborated with DevOps to containerize apps (Docker), enabling **50% faster deployments** and **40% scalability**
-- Delivered **98% bug-free code** by thorough testing and debugging
-- Built CI/CD pipelines with GitHub Actions, cutting deployment time by **40%**
-- Improved code efficiency, reducing resource consumption by **15%** and boosting system performance by **25%**
+### 🚀 About Me  
+- 💻 **3+ years experience** building scalable and performant web applications  
+- 🏦 Delivered **complex banking modules**: Cheque, Term Deposit, Recurring Deposit, Account Opening  
+- ⚡ Skilled in **React, Next.js, Redux, React Query, GraphQL, Docker, CI/CD**  
+- 🎯 Passionate about **performance optimization, reusable UI, and mentoring developers**  
+- 🌱 Exploring **microfrontends with Nx & Next.js** and advanced DevOps practices  
 
 ---
 
-## 🌟 Projects
+### 🛠️ Tech Stack  
 
-### Digi Core Internet Banking  
-iDigiCloud Technologies Pvt. Ltd., Mumbai (March 2023 – Present)
+#### 💻 Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 
-- Built dynamic layouts and reusable components with Next.js (SSR, routing, API handling)
-- Integrated React i18n for internationalization and seamless language switching
-- Standardized UI with Storybook for consistent, reusable design
+#### 🎨 UI/UX
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
+![ShadCN](https://img.shields.io/badge/ShadCN_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 
-### Digi Core Banker’s Workbench  
-iDigiCloud Technologies Pvt. Ltd., Mumbai (August 2022 – Present)
-
-- Co-built a schema-driven framework (React, TypeScript, React Hook Form), accelerating development by **50%**
-- Created reusable components, hooks, and utilities, cutting dev time by **40%**
-- Led development of 5 core banking modules (requirement analysis, API contracts, UI, backend integration)
-- Established scalable monorepo architecture, improving maintainability and reducing build time by **20%**
-- Integrated AG Grid for high-performance data tables (sorting, filtering, pagination)
-
----
-
-## 🎓 Education
-
-**Bachelor’s in Electronics and Telecommunication**  
-Government College of Engineering, Maharashtra, Nagpur — _2022_
+#### ⚙️ Tools & DevOps
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nx](https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 
 ---
 
-## 📫 Let's Connect
+### 📊 GitHub Stats  
 
-- [LinkedIn](https://linkedin.com/in/yash-ramteke)
-- [GitHub](https://github.com/YashRamteke101)
-- Email: yashramteke91@gmail.com
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical" alt="Yash's GitHub Stats" height="160"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical" alt="GitHub Streak" height="160"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical" alt="Top Languages" height="160"/>
+</p>
 
 ---
 
-> **Seeking roles in Frontend Engineering, UI/UX, or Full Stack Development. Let’s build something impactful together!**
+### 🌟 Highlighted Work  
+- 🔹 Architected **reusable hooks & components** → cut dev time by **40%**  
+- 🔹 Improved app **performance by 30%** with lazy loading, code splitting, and caching  
+- 🔹 Built **custom DataGrid** with i18n, sorting, filtering & grouped columns  
+- 🔹 Set up **Dockerized CI/CD pipelines** → **50% faster deployments**  
+- 🔹 Mentored juniors & conducted code reviews → **20% fewer post-release bugs**  
+
+---
+
+### 📫 Connect With Me  
+<p align="left">
+  <a href="https://www.linkedin.com/in/yourlinkedin" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+---
+
+⭐️ *"I don’t just write code, I build scalable solutions that make an impact."*  
